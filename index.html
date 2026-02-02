@@ -123,10 +123,12 @@
     }
 
     .fireworks {
-      width: min(380px, 90vw);
-      margin: 0 auto;
-      display: block;
-    }
+  max-width: 100%;   /* never wider than its container / screen */
+  width: auto;       /* keep aspect ratio */
+  height: auto;      /* keep aspect ratio */
+  display: block;
+  margin: 0 auto;
+}
 
     @keyframes pop {
       from { transform: scale(.96); opacity: 0; }
